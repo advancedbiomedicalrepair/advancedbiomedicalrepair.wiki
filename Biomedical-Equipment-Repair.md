@@ -1,0 +1,3 @@
+Advanced Bio Medical Repair offers expert [Biomedical Equipment Repair](https://www.advancedbiomedicalrepair.com/) to help healthcare facilities maintain the highest safety and performance standards. Our technicians are trained in servicing a wide variety of biomedical devices with precision and care. Trust us for efficient biomedical equipment repair services. 
+
+https://www.advancedbiomedicalrepair.com/wp-content/uploads/2021/10/CArm25-150x150.png
